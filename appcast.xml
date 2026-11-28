@@ -5,5 +5,20 @@
     <link>https://github.com/franciscocalderon2/conduit-releases</link>
     <description>Updates for Conduit for Mac.</description>
     <language>en</language>
+    <item>
+      <title>Conduit 1.8</title>
+      <pubDate>Sat, 28 Nov 2026 17:25:57 +0000</pubDate>
+      <sparkle:version>225</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>test</sparkle:channel>
+      <description sparkle:format="plain-text"><![CDATA[Conduit for Mac 1.8
+
+- Conduit now updates itself. It checks for a new version about once a day, or when you choose Conduit > Check for Updates..., and asks before installing.
+- Settings > Mac: turn the daily check on or off, see when Conduit last checked, or check now.
+- Updates are offered only when they're signed with Conduit's update key, and every build is signed with Developer ID and notarized by Apple.
+- Chats and terminals keep running in the helper while Conduit updates and restarts.]]></description>
+      <enclosure url="https://github.com/franciscocalderon2/conduit-releases/releases/download/v1.8-225/Conduit-1.8-225.dmg" type="application/x-apple-diskimage" length="28243430" sparkle:edSignature="Xv5R3/rYfo4dDU/SwuLyXk+Cyabk8HYqapLioquKUk6GyJg+peGfRAm72+rVvKNo1QNUyElutQf5tzuiUp8+Bg=="/>
+    </item>
   </channel>
 </rss>
