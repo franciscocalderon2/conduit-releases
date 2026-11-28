@@ -12,4 +12,4 @@ Requires macOS 15 or later, on Apple silicon or Intel. Each build is signed with
 
 ## Updates
 
-From 1.8 on, Conduit checks this repo's `appcast.xml` once a day and offers new versions; you can also choose **Conduit › Check for Updates…**. It installs an update only when the update is signed with Conduit's update key and the same Developer ID. Update checks send no information about you or your Mac.
+From 1.8 on, Conduit checks this repo's `appcast.xml` about once a day and offers new versions; you can also choose **Conduit › Check for Updates…**. It asks before installing anything. It accepts an update only when the download is signed with Conduit's update key (or, if that key ever changes, when the new app is signed with the same Developer ID), and every build published here is signed with Developer ID and notarized by Apple. Update checks send no information about you or your Mac.
