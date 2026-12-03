@@ -6,6 +6,50 @@
     <description>Updates for Conduit for Mac.</description>
     <language>en</language>
     <item>
+      <title>Conduit 1.10.1</title>
+      <pubDate>Thu, 03 Dec 2026 15:28:34 +0000</pubDate>
+      <sparkle:version>233</sparkle:version>
+      <sparkle:shortVersionString>1.10.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>test</sparkle:channel>
+      <description sparkle:format="plain-text"><![CDATA[Conduit for Mac 1.10.1
+
+New in 1.10.1
+- Diagrams in chat: Claude's Mermaid diagrams (flowcharts, sequence, class, state, Gantt, pie and more) and SVG drawings appear as pictures, drawn offline on your Mac.
+- Smoother streaming: replies appear steadily as if typed, and the chat glides down with them.
+- A notification's reply now shows in the chat when you open it.
+- The artifact viewer's second network block now works.
+
+Also in 1.10
+
+Claude Code
+- Changes view: see every file that differs from the last commit, read its diff, comment on lines and send the comments to Claude. It shows the branch's pull request and its checks (needs gh on the Mac; read-only).
+- Model and effort pickers, a context meter with Compact, and an auto-compact level.
+- Worktrees, a chat's own folder, archived chats, a side chat (Cmd-;), and Stop and Continue for sub-agents.
+- Connectors: see a chat's connectors, turn them off and on, and add or remove your own.
+- Tables and images draw in chat. Keyboard Shortcuts (Cmd-/) lists every shortcut.
+
+Files
+- Upload files and photos to the Mac, download files and folders (a folder comes as a zip), with a Transfers list.
+
+Appearance
+- Two new interface styles, Paper and Pocket, plus accent colours and a Compact density.
+- Settings, This Mac and the main commands are in the same places under every style.
+
+Mac
+- No more freezes after scrolling on macOS 27: sheets are windows of their own, and popovers are cards inside their window.
+- Compact rows with a hover highlight in lists.
+- Settings..., This Mac... and the menu bar commands work on the home screen and inside a folder.
+
+Fixes
+- About 110 fixes: crashes and lost work in the editor and the chat, reconnecting, the helper, contrast and wording.
+
+After you update
+- The Mac helper updates to 0.3.0 the first time Conduit 1.10.1 connects (if you're coming from 1.8). If chats or terminals are open, Conduit asks first.
+- Chats and terminals keep running while Conduit updates and restarts.]]></description>
+      <enclosure url="https://github.com/franciscocalderon2/conduit-releases/releases/download/v1.10.1-233/Conduit-1.10.1-233.dmg" type="application/x-apple-diskimage" length="36155726" sparkle:edSignature="THGNWmOl3VdKhJHhBqug77J+7rmDEoPWcqvRZhFoCFkDWlQnCh/OAvW3OQf3+H5vACeh2rKSYlYllSDC8c+OBA=="/>
+    </item>
+    <item>
       <title>Conduit 1.8</title>
       <pubDate>Sat, 28 Nov 2026 17:25:57 +0000</pubDate>
       <sparkle:version>225</sparkle:version>
