@@ -6,6 +6,27 @@
     <description>Updates for Conduit for Mac.</description>
     <language>en</language>
     <item>
+      <title>Conduit 1.10.3</title>
+      <pubDate>Sun, 06 Dec 2026 16:32:30 +0000</pubDate>
+      <sparkle:version>240</sparkle:version>
+      <sparkle:shortVersionString>1.10.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>test</sparkle:channel>
+      <description sparkle:format="plain-text"><![CDATA[Conduit for Mac 1.10.3
+
+New in 1.10.3
+- Onyx, a true-black style: pure black everywhere, soft white text that doesn't glare, colourful icon tiles, and a black editor and terminal. Settings > Interface Style > Onyx.
+
+Also new since 1.10.1 (in 1.10.2)
+- Folders anywhere on the Mac: the folder browser goes up past your home folder, and Go To jumps to Home, the Mac, or any connected drive, disk image or network share.
+- A page keeps its comments: an HTML page in the artifact viewer with its own comment tools can save them next to itself.
+- Chats side bar: section labels now scroll with the list instead of covering chats.
+
+After you update
+- The Mac helper stays at 0.3.0, so it isn't reinstalled. Chats and terminals keep running while Conduit updates and restarts.]]></description>
+      <enclosure url="https://github.com/franciscocalderon2/conduit-releases/releases/download/v1.10.3-240/Conduit-1.10.3-240.dmg" type="application/x-apple-diskimage" length="36150912" sparkle:edSignature="cC7FhHRYEzVIRHsfUXF9QKUZIiXp/Yeiv3/uG8iLDFp9+YgpVNIGfHTHRUzFTEypBfyFFmVT3ErR0rt4GkMmCA=="/>
+    </item>
+    <item>
       <title>Conduit 1.10.1</title>
       <pubDate>Thu, 03 Dec 2026 15:28:34 +0000</pubDate>
       <sparkle:version>233</sparkle:version>
