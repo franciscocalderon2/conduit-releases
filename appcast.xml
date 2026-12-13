@@ -6,6 +6,24 @@
     <description>Updates for Conduit for Mac.</description>
     <language>en</language>
     <item>
+      <title>Conduit 1.11</title>
+      <pubDate>Sun, 13 Dec 2026 17:43:53 +0000</pubDate>
+      <sparkle:version>256</sparkle:version>
+      <sparkle:shortVersionString>1.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>test</sparkle:channel>
+      <description sparkle:format="plain-text"><![CDATA[Conduit for Mac 1.11
+
+New in 1.11
+- Ivory and Slate, two new styles. Ivory has the look of Claude's desktop app: warm ivory or warm near-black, a clay orange accent, chats that read like a document. Picking an accent in Settings > Appearance replaces the orange everywhere, Claude's controls included. Slate has the look of the Codex app: neutral greys and a blue accent. Settings > Interface Style.
+- A built-in browser. File > New Browser Tab opens a browser beside your chat; Dev servers lists the ports open on the Mac, and localhost links in a chat open there.
+- The iOS Simulator inside Conduit. File > New Simulator Tab lists the Mac's simulators, boots one and shows its screen live: tap, swipe, type, press Home or Lock, and take screenshots to attach to a chat. Touches work on simulators Conduit boots; on one booted elsewhere, Xcode's Device Hub holds the input and the tab says how to get touches.
+
+After you update
+- The Mac helper moves to 0.4.0, so the first connection reinstalls it. Chats and terminals running in the helper keep running.]]></description>
+      <enclosure url="https://github.com/franciscocalderon2/conduit-releases/releases/download/v1.11-256/Conduit-1.11-256.dmg" type="application/x-apple-diskimage" length="37286928" sparkle:edSignature="C8Cc9DfO8J/wnmYDUOjN5+iCN9a6lnFxryIhaVi2Zcti9QXJ5RhxT1B4TBioeC77IK/FzAwm6Tbn47TSWacmBw=="/>
+    </item>
+    <item>
       <title>Conduit 1.10.3</title>
       <pubDate>Sun, 06 Dec 2026 16:32:30 +0000</pubDate>
       <sparkle:version>240</sparkle:version>
