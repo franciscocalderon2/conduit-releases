@@ -6,6 +6,28 @@
     <description>Updates for Conduit for Mac.</description>
     <language>en</language>
     <item>
+      <title>Conduit 1.12</title>
+      <pubDate>Mon, 14 Dec 2026 03:06:18 +0000</pubDate>
+      <sparkle:version>281</sparkle:version>
+      <sparkle:shortVersionString>1.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>test</sparkle:channel>
+      <description sparkle:format="plain-text"><![CDATA[Conduit for Mac 1.12
+
+Fixed
+- Conduit could freeze when it opened, or while you resized its window: with the window near its smallest width, a file open beside the chat and sub-agents running, the row of controls under the message box never finished laying out. Fixed.
+
+New in 1.12
+- Ivory and Slate now change the whole layout, not only the colours. With either style, an open folder shows a sidebar of your chats grouped by folder, the chat in a centred column, and a pane beside it for Changes, Terminal, Files, Browser, Artifacts, Agents, Search and the Simulator. Every other style keeps its layout, and switching style keeps your chats, files and terminals open.
+- Ivory: a fixed row of tool tabs, and while the pane is closed a rail of cards for the Mac and folder, changes and the pull request, running sub-agents and terminals, and the context level.
+- Slate: closable tabs with a + menu, a full view that hides the chat, and a terminal panel along the bottom (Command-J).
+- New commands in the View menu and the palette: Toggle Pane (Command-E), Show Browser (Shift-Command-B), Show Terminal, Show Simulator.
+
+After you update
+- The Mac helper stays at 0.4.0: nothing is reinstalled.]]></description>
+      <enclosure url="https://github.com/franciscocalderon2/conduit-releases/releases/download/v1.12-281/Conduit-1.12-281.dmg" type="application/x-apple-diskimage" length="38962708" sparkle:edSignature="MuipFZThxrctBfrF8ZLZAAalc6QbN2sJmM7SeM3KVf1GEGtcCRAFV6VSTTyBztXQ6NQ0G6U020FVc4OuuIISDg=="/>
+    </item>
+    <item>
       <title>Conduit 1.11</title>
       <pubDate>Sun, 13 Dec 2026 17:43:53 +0000</pubDate>
       <sparkle:version>256</sparkle:version>
